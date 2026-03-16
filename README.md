@@ -1,4 +1,4 @@
-# OpenCV Playground
+# 🎥 OpenCV Playground
 
 OpenCV를 공부하며 이미지 처리, 웹캠 영상 처리, 카메라 캘리브레이션, AR 렌더링 등을 직접 구현해본 저장소입니다.
 
@@ -6,7 +6,7 @@ OpenCV를 공부하며 이미지 처리, 웹캠 영상 처리, 카메라 캘리�
 
 ---
 
-## Included Projects
+## 📌 Included Projects
 
 - **OpenCV_playground**: 웹캠 영상 출력, 녹화, 좌우 반전
 - **Cartoon_Rendering**: edge detection과 smoothing을 활용한 cartoon effect
@@ -15,7 +15,7 @@ OpenCV를 공부하며 이미지 처리, 웹캠 영상 처리, 카메라 캘리�
 
 ---
 
-## Tech Stack
+## 🛠 Tech Stack
 
 - Python
 - OpenCV
@@ -23,7 +23,7 @@ OpenCV를 공부하며 이미지 처리, 웹캠 영상 처리, 카메라 캘리�
 
 ---
 
-## Project Structure
+## 📂 Project Structure
 
 ```text
 OpenCV-Playground/
@@ -35,7 +35,7 @@ OpenCV-Playground/
 
 ---
 
-## What I Learned
+## 📚 What I Learned
 
 - OpenCV 기반 이미지 / 영상 처리
 - 카메라 캘리브레이션
